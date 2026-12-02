@@ -1,20 +1,24 @@
 {
   "main": {
-    "id": "d6fc716f19379e66",
+    "id": "fbd69690743c7821",
     "type": "split",
     "children": [
       {
-        "id": "50c5138a7324dfad",
+        "id": "746c491af6a17b74",
         "type": "tabs",
         "children": [
           {
-            "id": "5fefe7d83405f8ca",
+            "id": "e3ece508b899c644",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "关系图谱"
+              "type": "markdown",
+              "state": {
+                "file": "README.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "README"
             }
           }
         ]
@@ -23,15 +27,15 @@
     "direction": "vertical"
   },
   "left": {
-    "id": "36cdce49396d38d6",
+    "id": "946da5ab54ebe791",
     "type": "split",
     "children": [
       {
-        "id": "126d81ed668feb34",
+        "id": "94bfa38f352d1975",
         "type": "tabs",
         "children": [
           {
-            "id": "dc03ea7047a4733c",
+            "id": "4c02e431b70998f2",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -46,7 +50,7 @@
             }
           },
           {
-            "id": "80118b8d850914a8",
+            "id": "c077e5cf6c71a564",
             "type": "leaf",
             "state": {
               "type": "search",
@@ -63,7 +67,7 @@
             }
           },
           {
-            "id": "95ab29fec31dea83",
+            "id": "ebfe8dc61afd2d27",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
@@ -79,22 +83,23 @@
       }
     ],
     "direction": "horizontal",
-    "width": 210.83334350585938
+    "width": 300
   },
   "right": {
-    "id": "3c9384c1da1cfd72",
+    "id": "6651b13aaf37d577",
     "type": "split",
     "children": [
       {
-        "id": "b68627b48bc7f0b8",
+        "id": "6679be98faad45d3",
         "type": "tabs",
         "children": [
           {
-            "id": "18ff6ad0164c7da4",
+            "id": "d8cab38ddf02ca8a",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
+                "file": "README.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -108,11 +113,12 @@
             }
           },
           {
-            "id": "0fc07058f5414b4a",
+            "id": "f6579d5d511384a6",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "README.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -121,7 +127,7 @@
             }
           },
           {
-            "id": "570d792eee4a6ce7",
+            "id": "d30fb39539bfa1a1",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -136,7 +142,7 @@
             }
           },
           {
-            "id": "a7353f5b35667691",
+            "id": "136402b3f6fbe61b",
             "type": "leaf",
             "state": {
               "type": "all-properties",
@@ -150,11 +156,12 @@
             }
           },
           {
-            "id": "7e875a04f03ec1b4",
+            "id": "bbee8c356685dc29",
             "type": "leaf",
             "state": {
               "type": "outline",
               "state": {
+                "file": "README.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -181,8 +188,8 @@
       "bases:新建数据库": false
     }
   },
-  "active": "5fefe7d83405f8ca",
+  "active": "e3ece508b899c644",
   "lastOpenFiles": [
-    "欢迎.md"
+    "README.md"
   ]
 }
