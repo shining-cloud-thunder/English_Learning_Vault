@@ -1,0 +1,6 @@
+2026-12-02T11:03:15.838Z service: endpoint=http://127.0.0.1:3080 cmd=dsh web --port {port} --no-open
+2026-12-02T11:03:47.323Z service: endpoint=http://127.0.0.1:3080 cmd=dsh web --port {port} --no-open
+2026-12-04T10:40:30.002Z service: endpoint=http://127.0.0.1:3080 cmd=dsh web --port {port} --no-open
+2026-12-04T10:41:18.278Z auto-update: up-to-date (preview)
+2026-12-04T11:09:13.185Z renderFrame endpoint=http://127.0.0.1:3080 token=…RiI&ob=1 ob=true size=0x0 fullRefreshes=0
+2026-12-04T11:09:14.074Z setDraft 可用：已撤掉自动填充的焦点门控（框选即出现）

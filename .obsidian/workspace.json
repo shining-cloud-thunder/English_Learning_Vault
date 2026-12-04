@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "746c491af6a17b74",
+        "id": "2a7e31fc14ee12f2",
         "type": "tabs",
         "children": [
           {
-            "id": "e3ece508b899c644",
+            "id": "a81de4705ce01d5c",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "split-diff-view",
               "state": {
-                "file": "README.md",
-                "mode": "source",
-                "source": false
+                "aFile": "Dinosaurs Before Dark.md",
+                "bFile": "Dinosaurs Before Dark.md",
+                "aRef": ""
               },
-              "icon": "lucide-file",
-              "title": "README"
+              "icon": "diff",
+              "title": "Diff: Dinosaurs Before Dark  (Working Tree)"
             }
           }
         ]
@@ -83,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 229.5
   },
   "right": {
     "id": "6651b13aaf37d577",
@@ -169,27 +169,50 @@
               "icon": "lucide-list",
               "title": "大纲"
             }
+          },
+          {
+            "id": "f97e04f996ff0d1d",
+            "type": "leaf",
+            "state": {
+              "type": "dsh-harness-view",
+              "state": {},
+              "icon": "dsh-logo",
+              "title": "DeepSeek Harness"
+            }
+          },
+          {
+            "id": "aa9b39259a8209d0",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
           }
-        ]
+        ],
+        "currentTab": 6
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
+      "dsh-harness:打开 DeepSeek Harness": false,
       "switcher:打开快速切换": false,
       "graph:查看关系图谱": false,
       "canvas:新建白板": false,
       "daily-notes:打开/创建今天的日记": false,
       "templates:插入模板": false,
       "command-palette:打开命令面板": false,
-      "bases:新建数据库": false
+      "bases:新建数据库": false,
+      "obsidian-git:Open Git source control": false
     }
   },
-  "active": "e3ece508b899c644",
+  "active": "a81de4705ce01d5c",
   "lastOpenFiles": [
+    "Dinosaurs Before Dark.md",
     "README.md"
   ]
 }
